@@ -16,23 +16,23 @@
       <img src="./assets/portfolio/annie-campus.jpg" width="260" alt="Annie Zhang on campus" />
       <h2>Annie Zhang</h2>
       <p><b>张偌萌</b></p>
-      <p><code>Finance</code> <code>Data</code> <code>AI</code></p>
+      <p><code>Finance</code> <code>Data</code> <code>Quant</code></p>
       <p><a href="mailto:anniezrm@163.com"><b>Contact me ↗</b></a></p>
     </td>
     <td width="69%" valign="top">
       <h2>Hi, I'm Annie 👋</h2>
       <p>
-        I am a Finance student at <b>Shandong University</b> and an incoming FinTech master's student at <b>CUHK-Shenzhen</b>.
+        I am a Finance student at <b>Shandong University</b> and an incoming FinTech master's student at <b>港中文</b>.
       </p>
       <p>
-        My interests sit at the intersection of <b>financial research, causal inference, machine learning, and human-centered technology</b>. I enjoy turning complex questions into testable evidence—and turning ideas into products people can actually use.
+        My interests sit at the intersection of <b>financial research, credit risk, quantitative modeling, and machine learning</b>. I enjoy turning complex questions into testable evidence—and turning ideas into products people can actually use.
       </p>
       <blockquote>
         用数据理解商业，也用研究回应真实世界。<br>
         <i>Understand business with data. Answer real-world questions through research.</i>
       </blockquote>
       <p>
-        <code>Green Finance</code> <code>Credit Risk</code> <code>Causal Inference</code><br>
+        <code>Quantitative Finance</code> <code>Credit Risk</code> <code>Causal Inference</code><br>
         <code>Machine Learning</code> <code>Computational Finance</code> <code>Responsible AI</code>
       </p>
     </td>
@@ -44,13 +44,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><code>2023 — 2027</code></p>
+      <p><code>2023.09 — 2027.06</code></p>
       <h3>Shandong University</h3>
-      <p>Bachelor of Finance</p>
+      <p>Bachelor of Finance · 93.51/100 · Rank 1</p>
     </td>
     <td width="50%" valign="top">
-      <p><code>NEXT CHAPTER</code></p>
-      <h3>CUHK-Shenzhen</h3>
+      <p><code>2027.09 — 2029.06</code></p>
+      <h3>港中文</h3>
       <p>Incoming MSc Student in FinTech</p>
     </td>
   </tr>
@@ -61,14 +61,17 @@
 | National Scholarship · 国家奖学金 | **2×** |
 | Provincial Government Scholarship · 省政府奖学金 | **1×** |
 | Linglong Social Scholarship · 玲珑社会奖学金 | **1×** |
-| Xiaomi Special Scholarship Nomination · 小米特等奖学金提名 | **1×** |
+| Xiaomi Scholarship · 小米奖学金 | Awarded |
+| President’s Scholarship · 校长奖学金 | Awarded |
+
+CET-4 **623** · CET-6 **604** · IELTS **6.5**
 
 ## 02 · Academic Research
 
 <table>
   <tr>
     <td width="38%" valign="top">
-      <a href="./assets/documents/green-finance-paper.pdf"><img src="./assets/portfolio/green-finance-paper.png" width="100%" alt="Green finance policy paper" /></a>
+      <a href="./assets/documents/paper-full.pdf"><img src="./assets/portfolio/green-finance-paper.png" width="100%" alt="Green finance policy paper" /></a>
     </td>
     <td width="62%" valign="top">
       <p><code>SSCI · JCR Q2 · FIRST AUTHOR</code></p>
@@ -76,7 +79,7 @@
       <p><i>The Synergistic Effect of Environmental Tax and Green Finance Policy on Corporate Green Technology Innovation</i></p>
       <p>Using 20,000+ firm-year observations and multi-period DID, PSM-DID, IV, and double machine learning to identify the policy synergy effect.</p>
       <p>
-        <a href="./assets/documents/green-finance-paper.pdf"><b>Read paper →</b></a>
+        <a href="./assets/documents/paper-full.pdf"><b>Read paper →</b></a>
         &nbsp;·&nbsp;
         <a href="https://doi.org/10.3390/su18094502"><b>DOI ↗</b></a>
       </p>
@@ -90,20 +93,42 @@
       <p><code>EI COMPENDEX · INDEPENDENT FIRST AUTHOR</code></p>
       <h3>Olympic Analytics with Neural Networks & SHAP</h3>
       <p>A hybrid machine-learning framework combining historical medal performance, host-country effects, event structure, neural networks, and Shapley decomposition.</p>
-      <p><a href="./assets/documents/olympic-ml-paper.pdf"><b>Read paper →</b></a></p>
+      <p><a href="./assets/documents/olympic-ei-paper.pdf"><b>Read paper →</b></a> · <a href="https://doi.org/10.1109/ICAIRC68035.2025.11385215">IEEE DOI ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <p><code>PATENT PROJECT · CO-INVENTOR</code></p>
       <h3>Monthly Heterogeneous Graphs for Corporate Risk</h3>
       <p>Integrating transaction relationships, KMV vulnerability relationships, and entity roles into monthly heterogeneous graphs to identify risk nodes and propagation paths.</p>
       <p><code>Heterogeneous Graph</code> <code>KMV</code> <code>Risk Propagation</code></p>
+      <p><a href="./assets/documents/patent-examination.pdf">专利审查材料 →</a></p>
     </td>
   </tr>
 </table>
 
-## 03 · Competition Honors
+### Travel Sentiment Research · 投稿中
 
-> Selected honors only. Certificates are intentionally omitted.
+[阅读全文](./assets/documents/travel-china-paper.html) · [下载原稿](./assets/documents/travel-china-paper.docx)
+
+### 新能源企业信用风险传染分析平台 V1.0
+
+共同著作权人 · Python / MySQL / TOPSIS / NetworkX / SIR。结合企业信用风险评价与复杂网络传播分析。
+
+登记号：**2026SR1273076** · 证书号：软著登字第18487357号 · 登记日期：2026.12.02。
+
+[正式软著证书](./assets/documents/software-certificate.png) · [受理通知书](./assets/documents/software-notice.pdf)
+
+## 03 · Research & Industry Experience
+
+| Experience | Focus / Materials |
+|:---|:---|
+| 中央财经 · ABM 研究 | 1,000 名异质消费者、24 个月；比较折扣、返现、积分与个性化激励的成本收益及 ROI。 |
+| 清华大学 · 科研经历 | 科研项目经历 |
+| 招商银行 · 公司金融 | 2024.07—2024.09 |
+| 国海证券 · 固定收益 | 2025.08—2025.11 |
+
+## 04 · Competition Honors
+
+> Selected competition honors · 数学建模优先展示。
 
 | Competition | Result |
 |:---|:---|
@@ -120,7 +145,7 @@
 | Tsinghua “今经乐道” Economic Hotspot Analysis Competition | **National Top 25** |
 | ESG Case Analysis Competition Final | **Third Prize** |
 
-## 04 · AI Projects
+## 05 · AI Projects & Games
 
 <table>
   <tr>
@@ -149,6 +174,14 @@
       <h3>🕯️ Snowbound Manor · 雪夜庄园</h3>
       <p>An atmospheric interactive mystery featuring explorable locations, character dialogue, evidence collection, deduction, and multiple endings.</p>
       <p><a href="https://annie-zrm.github.io/Annie-ZRM/snowbound-manor/"><b>Play the game →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <p><code>3D EXPLORATION × DARK FAIRYTALE × INTERACTIVE STORY</code></p>
+      <h3>🪡 Echoes Behind the Wall · 墙后回声 <sup>NEW</sup></h3>
+      <p>A browser-based third-person 3D narrative game built with Babylon.js and TypeScript. Follow the voice of the “Other Mother,” cross the wallpaper door, and explore the shifting boundary between home and the other world.</p>
+      <p><a href="https://annie-zrm.github.io/Annie-ZRM/echo-home/"><b>Enter the other world →</b></a> · Desktop browser recommended</p>
     </td>
   </tr>
 </table>
